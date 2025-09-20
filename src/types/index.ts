@@ -6,3 +6,11 @@ export interface BaseError {
   code?: string;
   config?: string;
 }
+
+export interface Column {
+  pice: string;
+  cryptoName: string;
+  symbol: string;
+  volume: string;
+  marketCap: number;
+}
